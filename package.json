@@ -1,0 +1,34 @@
+{
+  "name": "dfuk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "npm run verify:release && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run && python3 scripts/test_firmware.py",
+    "verify:release": "node scripts/verify-release.mjs",
+    "firmware:build": "bash scripts/build-firmware.sh",
+    "release:prepare": "python3 scripts/prepare_release.py",
+    "test:browser": "playwright test",
+    "package:vercel": "npm run build && python3 scripts/package_vercel.py"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/fraunces": "^5.3.1",
+    "@noble/hashes": "^1.8.0",
+    "esptool-js": "0.7.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/w3c-web-serial": "1.0.8",
+    "typescript": "~5.9.3",
+    "vite": "8.4.1",
+    "vitest": "^4.0.0"
+  }
+}

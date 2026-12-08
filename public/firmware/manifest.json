@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "DFUk",
+  "version": "0.1.0",
+  "board": "spark-analyzer",
+  "chip": "ESP32-C3",
+  "flashSize": "4MB",
+  "adapter": "controlled-source-v1",
+  "validation": "bench-test-required",
+  "sourceSha256": "c0917a23d544f16e224ca657f42f70d306ee30523437dc4e10b6342f7cd65fff",
+  "idf": "5.5.2",
+  "files": [
+    {
+      "path": "bootloader.bin",
+      "address": 0,
+      "size": 21168,
+      "sha256": "be1059720c5ae4dc4087d97028b32bb30aa60e7451e98d74c9c39e58758c3d14",
+      "md5": "4f4491f558fbde299c4fd2114554686c"
+    },
+    {
+      "path": "partitions.bin",
+      "address": 32768,
+      "size": 3072,
+      "sha256": "5e71c3c890e04714daa03b21a0d23953a2dadf9fdf15eec02b886f7b6e9f8c81",
+      "md5": "d845cbc34f76d600bd979245058ddbe5"
+    },
+    {
+      "path": "dfuk.bin",
+      "address": 65536,
+      "size": 185040,
+      "sha256": "91c6280cfd3d09649ed56d00bc076304c5d66a44dc299429e95b9a81aa6e59f6",
+      "md5": "1b0b78c7694dd6e538ef2195cacbbe3d"
+    }
+  ],
+  "merged": {
+    "path": "dfuk-full.bin",
+    "address": 0,
+    "size": 250576,
+    "sha256": "7924f1271f57b6e54d211207c8b0c039238073af76e133b56ae826a2bb878e7b"
+  }
+}
